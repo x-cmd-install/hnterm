@@ -51,3 +51,15 @@
     - MIT
   categories:
     - extra/tool
+- repo: vaur
+  srcname: hnterm
+  binname: hnterm
+  visiblename: hnterm
+  version: "0.4"
+  origversion: 0.4-1
+  status: newest
+  summary: Hacker News in the terminal
+  maintainers:
+    - giovani_geek@aur
+  licenses:
+    - MIT
